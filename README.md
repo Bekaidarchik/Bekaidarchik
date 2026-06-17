@@ -31,14 +31,15 @@ Low-voltage Arduino/ESP32 energy-monitoring workflow for voltage, current, power
 Interactive browser calculator for electrical cable voltage-drop checks, conductor comparison, cable loss, and efficiency estimates.
 
 **Tech:** HTML, CSS, JavaScript, canvas charts, electrical formulas  
-**Repository:** https://github.com/Bekaidarchik/cable-voltage-drop-calculator
+**Repository:** https://github.com/Bekaidarchik/cable-voltage-drop-calculator  
+**Live demo:** https://bekaidarchik.github.io/cable-voltage-drop-calculator/
 
 ### BrightSAT Case Study
 
-Private full-stack SAT prep platform with realistic practice-test flows, targeted practice, completed-test tracking, and learner dashboard workflows. A public sanitized case study should be published separately to show the architecture without exposing private code or content.
+Public case study for a private full-stack SAT prep platform with realistic practice-test flows, targeted practice, completed-test tracking, and learner dashboard workflows.
 
 **Tech:** Next.js, React, TypeScript, Prisma, Supabase, Tailwind CSS  
-**Suggested public repo:** `brightsat-case-study`
+**Repository:** https://github.com/Bekaidarchik/brightsat-case-study
 
 ## Tech Stack
 
