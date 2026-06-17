@@ -1,4 +1,4 @@
-# Hi, I'm Bekaidarchik
+# Hi, I'm Bekaidar
 
 I am building Electrical and Computer Engineering projects that connect hardware, data, and software: energy monitoring, piezoelectric harvesting, practical engineering calculators, and full-stack learning platforms.
 
